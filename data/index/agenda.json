@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:32:22+09:00",
+  "generated_at": "2026-12-05T11:46:46+09:00",
   "ref_date": "2026-07-21",
   "fields": [
     {
@@ -5816,34 +5816,33 @@
       "window_days": 28,
       "items": [
         {
-          "text": "시행령 중심 후속 조치 논의와 과징금·법정형 상향을 위한 정부입법 준비가 집중적으로 이뤄졌으며, 두 스레드는 각각 26건·25건의 발언이 있었고 마지막 발언일은 2026-07-21·2026-07-16이다.",
+          "text": "시행령·법률 기반 규제 강화 논의가 이어져 시행령 중심 조치 추진([connect-enforcement-decree-law] 발언 26건, 마지막 2026-07-21)과 과징금·법정형 상향을 위한 정부입법 준비([increase-penalties-prep] 발언 25건, 마지막 2026-07-16)가 병행되었다.",
           "thread_ids": [
             "connect-enforcement-decree-law",
             "increase-penalties-prep"
           ]
         },
         {
-          "text": "연료·유통 관련 수급·물가 대응 논의가 여러 스레드로 전개되어, 외교를 통한 수급 협의(8건, 마지막 2026-07-14), 주유소 유류값 대응 및 대응부처 지정 보고(5건, 마지막 2026-07-21), 필수품 독과점 실태 점검(2건, 마지막 2026-07-21) 등이 진행되었다.",
+          "text": "유류·필수품 수급·가격 관련 점검과 대응 체계 마련 흐름으로 주유소 유류값 대응방안 보고([fuel-price-response-report] 발언 5건, 마지막 2026-07-21), 필수품 독과점 실태 점검([essential-goods-monitoring] 발언 2건, 마지막 2026-07-21), 석유 최고가격제 검토([review-fuel-price",
           "thread_ids": [
-            "pursue-diplomatic-supply-talks",
             "fuel-price-response-report",
-            "essential-goods-monitoring"
+            "essential-goods-monitoring",
+            "review-fuel-price-cap"
           ]
         },
         {
-          "text": "행정·보고 체계 개선과 관련해 행정복구 및 관계부처 보고 관리(7건, 마지막 2026-07-21), 보고자료 정성·시각화 개선(6건, 마지막 2026-07-15), 부처별 1일 단위 수급 모니터링(2건, 마지막 2026-06-30) 논의가 이어졌다.",
+          "text": "행정·보고 체계 정비와 자료 개선 관련해 행정복구 및 관계부처 보고 관리([ensure-administrative-recovery-report] 발언 7건, 마지막 2026-07-21)와 보고자료 정성·시각화 개선([improve-presentation-materials] 발언 6건, 마지막 2026-07-15)이 진행되었다.",
           "thread_ids": [
             "ensure-administrative-recovery-report",
-            "improve-presentation-materials",
-            "daily-supply-monitoring"
+            "improve-presentation-materials"
           ]
         },
         {
-          "text": "디지털·신기술 규제 및 안전 관련 논의로 디지털화폐 별도 보고(8건, 신규, 마지막 2026-07-21), AI·첨단장비 활용 안전점검 도입(3건, 마지막 2026-07-16), AI창작물 표시제도 법제 정비(1건, 신규, 마지막 2026-07-16) 등이 제기되었다.",
+          "text": "안전·감사·집행 관련 조치로 AI·첨단장비 활용 안전점검 도입([ai-safety-inspection] 발언 3건, 마지막 2026-07-16), 공공기관 고용관행 신속점검([public-employment-audit] 발언 4건, 마지막 2026-07-16), 지원사업 위반 시 제재 강화([strengthen-sanctions-support-program",
           "thread_ids": [
-            "report-digital-currency",
             "ai-safety-inspection",
-            "ai-generated-content-labeling"
+            "public-employment-audit",
+            "strengthen-sanctions-support-programs"
           ]
         }
       ]
